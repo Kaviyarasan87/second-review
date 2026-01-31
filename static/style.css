@@ -1,0 +1,242 @@
+/* ====================================================
+   PredMaint AI - UI Demo CSS
+   Professional Industrial Dashboard Theme
+   ==================================================== */
+
+:root {
+    --primary: #667eea;
+    --secondary: #764ba2;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+    --bg-white: #ffffff;
+    --bg-light: #f9fafb;
+    --border: #e5e7eb;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Main Header */
+.main-header {
+    text-align: center;
+    padding: 2.5rem 2rem;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: white;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+}
+
+.main-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+}
+
+.main-subtitle {
+    font-size: 1.2rem;
+    opacity: 0.95;
+    margin: 0;
+}
+
+/* Feature Cards */
+.feature-card {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    color: white;
+    text-align: center;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    border: 2px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 16px 32px rgba(102, 126, 234, 0.4);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.feature-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    display: block;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.feature-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.feature-description {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin: 1rem 0;
+    letter-spacing: 0.5px;
+}
+
+.status-normal {
+    background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+    color: #065f46;
+    border: 3px solid var(--success);
+}
+
+.status-warning {
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+    color: #92400e;
+    border: 3px solid var(--warning);
+}
+
+.status-critical {
+    background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+    color: #991b1b;
+    border: 3px solid var(--danger);
+}
+
+/* Metric Cards */
+.metric-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid var(--primary);
+    transition: all 0.3s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.metric-value {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin: 0.5rem 0;
+}
+
+.metric-label {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* Motor Animation Container */
+.motor-container {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    border-radius: 24px;
+    padding: 4rem 3rem;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(102, 126, 234, 0.3);
+    margin: 2rem 0;
+}
+
+.motor-icon {
+    font-size: 10rem;
+    animation: rotate 3s linear infinite;
+    display: inline-block;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.motor-fast { animation-duration: 0.8s !important; }
+.motor-medium { animation-duration: 2s !important; }
+.motor-slow { animation-duration: 5s !important; }
+
+/* Upload Box */
+.upload-box {
+    border: 4px dashed var(--primary);
+    border-radius: 16px;
+    padding: 4rem 3rem;
+    text-align: center;
+    background: var(--bg-light);
+    transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+    background: #f3f4f6;
+    border-color: var(--secondary);
+    transform: scale(1.02);
+}
+
+/* Input Section */
+.input-section {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+/* Result Card */
+.result-card {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem 2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    margin-top: 2rem;
+    border-top: 6px solid var(--primary);
+}
+
+/* Info Boxes */
+.info-box {
+    background: #eff6ff;
+    border-left: 5px solid #3b82f6;
+    border-radius: 12px;
+    padding: 1.25rem 1.75rem;
+    margin: 1.5rem 0;
+}
+
+.info-box-warning {
+    background: #fffbeb;
+    border-left-color: var(--warning);
+}
+
+.info-box-success {
+    background: #f0fdf4;
+    border-left-color: var(--success);
+}
+
+.info-box-danger {
+    background: #fef2f2;
+    border-left-color: var(--danger);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-title { font-size: 2rem; }
+    .main-subtitle { font-size: 1rem; }
+    .feature-icon { font-size: 3rem; }
+    .motor-icon { font-size: 6rem; }
+    .metric-value { font-size: 2rem; }
+}
